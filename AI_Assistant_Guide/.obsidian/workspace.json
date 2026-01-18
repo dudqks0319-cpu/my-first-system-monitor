@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "e51b34a92a1a95b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "e50dc7c6147b01a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c21665262566064",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rules/02_제미나이CLI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02_제미나이CLI"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1122546b7ad294f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c69ee9eb963aa47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "084ec36566e1c6bd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "74d6719b24d66e33",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "6d38e86895a23384",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2ea558e85c279e2c",
+    "type": "split",
+    "children": [
+      {
+        "id": "aaa7e2958b6adb5b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0aa8c55ce0c7250",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Rules/02_제미나이CLI.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "02_제미나이CLI 의 백링크"
+            }
+          },
+          {
+            "id": "a17eed320dc9240b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Rules/02_제미나이CLI.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "02_제미나이CLI 의 나가는 링크"
+            }
+          },
+          {
+            "id": "f31e1af777d2e0e6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "2e72865548faf8d7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "e28b2ccb34aa42de",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Rules/02_제미나이CLI.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "02_제미나이CLI 의 개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "9c21665262566064",
+  "lastOpenFiles": [
+    "Workflows/로컬브레인.md",
+    "Rules/01_영빈모드.md",
+    "MCP/03_확장기능_노션_DB_도구.md",
+    "MCP/02_개발도구_태스크_깃허브_문서.md",
+    "MCP/01_기본기능_파일_메모리.md",
+    "MCP/00_MCP란.md",
+    "README.md",
+    "Skills/07_특수_스킬.md",
+    "Skills/06_테스트_디버깅.md",
+    "Skills/05_개발도구_유틸리티.md",
+    "Skills/04_모바일_앱.md",
+    "Skills/03_백엔드_데이터.md",
+    "Skills/02_프론트엔드_디자인.md",
+    "Skills/01_기획_생각.md",
+    "Skills/00_스킬이란.md",
+    "Rules/02_제미나이CLI.md",
+    "Workflows/코드리뷰.md",
+    "Workflows/커밋.md",
+    "Workflows/팀_오케스트라.md",
+    "Workflows/깊게파기.md",
+    "Workflows/브레인스토밍.md",
+    "Workflows/새프로젝트.md",
+    "Workflows/디버그.md",
+    "Workflows/5가지비교.md"
+  ]
+}
